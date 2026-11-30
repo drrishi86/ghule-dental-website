@@ -20,6 +20,9 @@
       var preferredDate = dateEl ? dateEl.value : "";
 
       if (!name || phone.length < 10) return;
+      if (preferredDate && new Date(preferredDate + "T00:00:00").getDay() === 0) {
+        return;
+      }
 
       var dedupKey = name + "|" + phone + "|" + preferredDate;
       var now = Date.now();
