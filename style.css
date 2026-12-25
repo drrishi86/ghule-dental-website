@@ -1779,3 +1779,326 @@ button.info-card, a.info-card { cursor: pointer; }
   }
 }
 /* FAQ-SECTION-END */
+
+/* DEDICATED-PAGES-CSS-START */
+/* =========================================================
+   Dedicated Treatment Pages & Regional SEO Hub
+   ========================================================= */
+.btn-outline-dark {
+  border-color: var(--gold);
+  color: var(--maroon-deep);
+  background: var(--white);
+  padding: 9px 16px;
+  font-size: 0.78rem;
+}
+.btn-outline-dark:hover {
+  background: var(--maroon);
+  color: var(--gold-light);
+  transform: translateY(-1px);
+}
+
+.sp-hero {
+  background:
+    radial-gradient(circle at 82% 24%, rgba(198, 160, 82, 0.22), transparent 46%),
+    linear-gradient(135deg, #240710 0%, #3E0E1C 52%, #521426 100%);
+  color: var(--white);
+  padding: 54px 0 68px;
+}
+.sp-hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.85fr;
+  gap: 40px;
+  align-items: center;
+}
+.sp-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.72);
+  margin-bottom: 16px;
+}
+.sp-breadcrumb a:hover { color: var(--gold-light); }
+.sp-hero h1 {
+  color: var(--white);
+  font-size: clamp(1.9rem, 3.6vw, 2.9rem);
+  margin-bottom: 16px;
+}
+.sp-lead {
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 1rem;
+  max-width: 600px;
+  margin-bottom: 24px;
+}
+.sp-trust-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin-top: 22px;
+  font-size: 0.8rem;
+  color: var(--gold-light);
+  font-weight: 600;
+}
+.sp-hero-card {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(226, 198, 134, 0.42);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  box-shadow: var(--shadow-lg);
+}
+.sp-hero-img {
+  aspect-ratio: 4 / 3;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--white);
+  margin-bottom: 14px;
+}
+.sp-hero-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.sp-hero-meta strong {
+  display: block;
+  color: var(--gold-light);
+  font-family: 'Lora', serif;
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+.sp-hero-meta span {
+  display: block;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.84);
+}
+
+.sp-two-col {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 26px;
+}
+.sp-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--gold);
+  border-radius: var(--radius-md);
+  padding: 30px 28px;
+  box-shadow: var(--shadow-sm);
+}
+.sp-card h2 {
+  font-size: clamp(1.38rem, 2.2vw, 1.78rem);
+  margin-bottom: 14px;
+}
+.sp-card p {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.sp-check-list {
+  list-style: none;
+  display: grid;
+  gap: 11px;
+  font-size: 0.92rem;
+  color: var(--ink);
+}
+.sp-check-list li {
+  position: relative;
+  padding-left: 24px;
+}
+.sp-check-list li::before {
+  content: "✦";
+  position: absolute;
+  left: 0;
+  color: var(--gold);
+}
+
+.sp-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.sp-step-card {
+  background: var(--ivory);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--maroon);
+  border-radius: var(--radius-md);
+  padding: 24px 20px;
+  box-shadow: var(--shadow-sm);
+}
+.sp-step-card h3 {
+  font-size: 1.04rem;
+  margin-bottom: 9px;
+}
+.sp-step-card p {
+  font-size: 0.86rem;
+  color: var(--muted);
+  line-height: 1.62;
+}
+
+.sp-marathi-box {
+  margin-top: 38px;
+  background: linear-gradient(135deg, #FAF7F2 0%, #F5ECD9 100%);
+  border: 1px solid var(--gold);
+  border-left: 5px solid var(--maroon);
+  border-radius: var(--radius-md);
+  padding: 28px 30px;
+  box-shadow: var(--shadow-sm);
+}
+.sp-mr-pill {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--maroon);
+  background: var(--white);
+  border: 1px solid var(--gold);
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+.sp-marathi-box h3 {
+  font-size: 1.24rem;
+  margin-bottom: 10px;
+}
+.sp-marathi-box p {
+  font-family: 'Noto Sans Devanagari', 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.95rem;
+  color: var(--ink);
+  line-height: 1.85;
+}
+
+.sp-area-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.sp-area-pills span {
+  background: var(--gold-pale);
+  color: var(--maroon-deep);
+  border: 1px solid rgba(198, 160, 82, 0.55);
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.sp-related-wrap {
+  margin-top: 48px;
+  padding-top: 36px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+}
+.sp-related-wrap h3 {
+  font-size: 1.32rem;
+  margin-bottom: 20px;
+}
+.sp-related-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.sp-related-link {
+  background: var(--ivory);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 15px 18px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--maroon-deep);
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+.sp-related-link:hover {
+  background: var(--maroon);
+  color: var(--gold-light);
+  border-color: var(--gold);
+  transform: translateY(-2px);
+}
+
+/* Homepage Dedicated Guides Hub & Footer SEO Strip */
+.guides-hub {
+  margin-top: 46px;
+  background: linear-gradient(135deg, #FAF7F2 0%, #F5ECD9 100%);
+  border: 1px solid var(--gold);
+  border-radius: var(--radius-md);
+  padding: 32px 28px;
+  box-shadow: var(--shadow-sm);
+}
+.guides-hub-head {
+  text-align: center;
+  max-width: 740px;
+  margin: 0 auto 24px;
+}
+.guides-hub-head h3 {
+  font-size: clamp(1.36rem, 2.3vw, 1.82rem);
+  margin-bottom: 8px;
+}
+.guides-hub-head p {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.guides-hub-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+}
+.guide-pill-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--maroon);
+  border-radius: var(--radius-sm);
+  padding: 16px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.guide-pill-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--gold);
+  box-shadow: var(--shadow-md);
+}
+.guide-pill-card strong {
+  font-family: 'Lora', serif;
+  font-size: 0.92rem;
+  color: var(--maroon-deep);
+  line-height: 1.35;
+}
+.guide-pill-card span {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--gold);
+}
+
+.footer-seo-guides {
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(226, 198, 134, 0.16);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  font-size: 0.8rem;
+}
+.footer-seo-guides strong {
+  color: var(--gold-light);
+}
+.footer-seo-guides a {
+  color: rgba(255, 255, 255, 0.82);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.footer-seo-guides a:hover {
+  color: var(--gold-light);
+}
+
+@media (max-width: 1080px) {
+  .sp-hero-grid, .sp-two-col { grid-template-columns: 1fr; }
+  .sp-steps-grid { grid-template-columns: repeat(2, 1fr); }
+  .sp-related-grid { grid-template-columns: repeat(2, 1fr); }
+  .guides-hub-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 720px) {
+  .sp-steps-grid, .sp-related-grid, .guides-hub-grid { grid-template-columns: 1fr; }
+  .nav-home-btn { padding: 7px 12px; font-size: 0.74rem; }
+  .sp-marathi-box { padding: 22px 18px; }
+}
+/* DEDICATED-PAGES-CSS-END */
