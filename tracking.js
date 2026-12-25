@@ -3,7 +3,7 @@
    Replace G-XXXXXXXXXX with your GA4 Measurement ID anytime
    ========================================================= */
 (function () {
-  var GA4_MEASUREMENT_ID = "G-XXXXXXXXXX";
+  var GA4_MEASUREMENT_ID = "G-3Y715G7NW0";
 
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
